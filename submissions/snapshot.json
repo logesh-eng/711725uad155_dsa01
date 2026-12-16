@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T10:09:27Z",
+  "generated_at": "2026-12-16T10:19:08Z",
   "installation_id": "5787c1f6-134c-4f11-8403-9c0f471a1a42",
   "integrity_flags": [],
-  "log_head_hash": "d665c459f07a652579e45bc8c77b4ce09580b7a38aea8f567c1b4f0acad3baec",
-  "log_head_seq": 78,
-  "previous_commit": "49d1e93637a2a053152f157dae4724815f979af0",
-  "previous_snapshot_hash": "f3ab9c025b1c9caee2242d831f98d64ffee7e7eadb50ab03d69ab023d3329710",
+  "log_head_hash": "95758aa381290c9a84b741c5359dbd94b53d70391cd52db70b813b0ebb19587b",
+  "log_head_seq": 90,
+  "previous_commit": "04f6d5592ebfe4d41e24d304f3b02561da6a4b35",
+  "previous_snapshot_hash": "24ce8056eb8bb802460b08987f3c75a3b87d1650f8479f6ec53b6592efe8a9d2",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "312fe398-3f97-4924-b8a2-0b18aeca66bc",
+  "snapshot_id": "8d464e40-14c3-48ef-a678-289ad541fef1",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -372,7 +372,7 @@
         "activities": [
           {
             "activity_id": "m4-binary-search",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 3,
               "score": 3
@@ -399,7 +399,7 @@
           },
           {
             "activity_id": "m4-first-bad",
-            "attempts": 5,
+            "attempts": 6,
             "best_score": {
               "max": 3,
               "score": 3
@@ -408,7 +408,7 @@
           },
           {
             "activity_id": "m4-fix-binary-search",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 2,
               "score": 2
@@ -417,7 +417,7 @@
           },
           {
             "activity_id": "m4-log-steps",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -426,7 +426,7 @@
           },
           {
             "activity_id": "m4-needs-sorted",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -435,7 +435,7 @@
           },
           {
             "activity_id": "m4-order-binary-search",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -444,7 +444,7 @@
           },
           {
             "activity_id": "m4-predict-mids",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -463,7 +463,10 @@
         ],
         "activities_passed": 8,
         "activities_total": 11,
-        "best_assessment": null,
+        "best_assessment": {
+          "max": 7000,
+          "score": 3000
+        },
         "module_id": "m4-binary-search"
       },
       {
