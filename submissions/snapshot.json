@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T09:17:51Z",
+  "generated_at": "2026-12-16T09:24:28Z",
   "installation_id": "5787c1f6-134c-4f11-8403-9c0f471a1a42",
   "integrity_flags": [],
-  "log_head_hash": "a66f1429ce7ec88dd8db133a006f94b52f2c6cf11de45aa186046b43a93f96b5",
-  "log_head_seq": 48,
-  "previous_commit": "52752baca57c9ee799b14e971e33f27df2a54642",
-  "previous_snapshot_hash": "9d6ae89928021916d6d835e78b5c07bdf14d33af0c6b4afd3106af097f4e8fa5",
+  "log_head_hash": "2b492e3390c34f424e5c40fd86ac50a7e912e39b071202bfb76ad7d65ae6a858",
+  "log_head_seq": 58,
+  "previous_commit": "d2617e95d637df58f28bd640dc85f9083f6e4cf2",
+  "previous_snapshot_hash": "604d35e19a25d1fd6dd7e8019df9bab5bdcfdf7f5f2629940d380c23b9fa054b",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "1d07e224-ae0b-4beb-a11b-e80c2f2c4674",
+  "snapshot_id": "e79a2545-6adb-42ce-94ec-1550fbd45d16",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -31,6 +31,10 @@
       {
         "earned_at": "2026-12-16T08:55:20Z",
         "id": "independent_thinker"
+      },
+      {
+        "earned_at": "2026-12-16T09:17:56Z",
+        "id": "first_mastery"
       }
     ],
     "modules": [
@@ -294,7 +298,7 @@
           },
           {
             "activity_id": "m3-match-ops",
-            "attempts": 1,
+            "attempts": 4,
             "best_score": {
               "max": 5,
               "score": 5
@@ -312,7 +316,7 @@
           },
           {
             "activity_id": "m3-predict-queue",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -321,7 +325,7 @@
           },
           {
             "activity_id": "m3-predict-stack",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -339,7 +343,7 @@
           },
           {
             "activity_id": "m3-real-life",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -358,7 +362,10 @@
         ],
         "activities_passed": 9,
         "activities_total": 12,
-        "best_assessment": null,
+        "best_assessment": {
+          "max": 7000,
+          "score": 2000
+        },
         "module_id": "m3-stack-queue"
       },
       {

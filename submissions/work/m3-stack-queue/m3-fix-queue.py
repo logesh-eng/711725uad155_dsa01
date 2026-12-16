@@ -6,4 +6,4 @@ line.append("Ravi")
 line.append("Meena")
 
 while line:
-    print("Serving", line.popleft())
+    print(line.popleft())
